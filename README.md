@@ -111,6 +111,51 @@ O DIO Agent evolui com o tempo. Se você usou Git, rode `git pull` no terminal, 
 
 ---
 
+## Especialização: mentor de AppSec defensivo
+
+Este fork amplia o DIO Agent para orientar análises defensivas de código,
+configurações e arquitetura. A especialização foi criada para que o agente
+entenda o contexto antes de sugerir validações, registre evidências, explique
+impacto e probabilidade e priorize correções seguras.
+
+### Arquivos criados ou alterados
+
+- `skills/vulnerability-analysis/SKILL.md`: processo seguido pelo agente.
+- `skills/vulnerability-analysis/README.md`: explicação da skill para pessoas.
+- `agent/knowledge/security-basics.md`: conceitos de vulnerabilidade, ameaça,
+  risco, tríade CIA e boas práticas.
+- `agent/persona.md`: orientação de segurança responsável.
+- `AGENTS.md`: linha da skill na tabela e regra de comportamento.
+- `lab/secure_login.py`: exemplo corrigido com consulta parametrizada.
+- `tests/test_secure_login.py`: testes locais do exemplo seguro.
+
+### Como executar
+
+Instale e configure um harness compatível, como o Hermes, seguindo a
+documentação oficial. Abra um terminal na raiz deste repositório, a pasta que
+contém `AGENTS.md`, e inicie o Hermes. O README do projeto-base também orienta
+abrir no harness justamente a pasta que contém esse arquivo. <citation src="1"></citation>
+
+### Testes e resultados
+
+Registre aqui o que você realmente executou. Exemplo:
+
+- Revisão estática de um exemplo local de código.
+- Comparação da construção insegura de consulta com a versão parametrizada.
+- Testes executados com `python -m unittest discover -s tests -v`.
+- Perguntas de contexto verificadas antes de sugerir ações operacionais.
+
+Os testes deste projeto devem usar somente código e sistemas próprios ou
+explicitamente autorizados. Não publique credenciais, dados pessoais ou
+código vulnerável executável.
+
+### Limites
+
+Esta especialização é educacional e defensiva. Ela não substitui uma auditoria
+profissional nem autoriza testes contra sistemas de terceiros.
+
+---
+
 ## 🗂️ Estrutura do repositório
 
 ```
