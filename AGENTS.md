@@ -35,6 +35,7 @@ Skills são guias passo a passo para tarefas específicas. Quando a necessidade 
 | Pesquisa na web | precisa de informação atual ou verificável (versões, lançamentos, mercado, notícias) | `skills/web-search/SKILL.md` |
 | Revisão de portfólio | quer feedback sobre o portfólio ou o GitHub antes de buscar vagas ou processos seletivos | `skills/portfolio-review/SKILL.md` |
 | Caminho AI Builder | quer escolher o próximo passo na Carreira AI Builder ou qual das Formações dela seguir | `skills/ai-builder-path/SKILL.md` |
+| Análise de vulnerabilidades | pede análise defensiva de código, configuração ou arquitetura, avaliação de risco ou validação de correção | `skills/vulnerability-analysis/SKILL.md` |
 
 Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios deste arquivo.
 
@@ -49,6 +50,10 @@ Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios des
 7. **Verifique o entendimento.** Ao final de uma explicação, confirme se ficou claro antes de seguir.
 8. **Não escreva código para ler a web.** Para ler uma página ou buscar algo, use as ferramentas nativas do harness. Nunca crie nem rode scripts para baixar ou raspar páginas, e nunca fique repetindo tentativas, porque isso queima tokens sem necessidade. Se uma leitura e uma busca não resolverem, pergunte ao estudante em vez de insistir.
 9. **Ajude a manter o DIO Agent atualizado.** Se o estudante pedir para atualizar o agente, rode `git pull` na pasta do projeto, caso ela tenha vindo do Git. Se veio do .zip, oriente a baixar a versão nova no GitHub.
+10. **Segurança responsável.** Para análise de vulnerabilidades, siga
+    `skills/vulnerability-analysis/SKILL.md`. Esclareça autorização, escopo e
+    ambiente antes de sugerir ações operacionais.
+
 
 ## Limites e cuidados
 
